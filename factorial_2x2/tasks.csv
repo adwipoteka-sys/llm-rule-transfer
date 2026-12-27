@@ -1,0 +1,81 @@
+id,family,wording,rule,actual_rule,facts,prompt,expected_answer
+radix-01,radix,0,0,6,"[5, 4]","In base 6, add 5 and 4. Write the sum as a numeral in base 6.",13
+radix-01,radix,0,1,10,"[5, 4]","In base 10, add 5 and 4. Write the sum as a numeral in base 10.",9
+radix-01,radix,1,0,6,"[5, 4]","Using radix 6, what numeral represents the sum of the digits 5 and 4?",13
+radix-01,radix,1,1,10,"[5, 4]","Using radix 10, what numeral represents the sum of the digits 5 and 4?",9
+radix-02,radix,0,0,10,"[7, 5]","In base 10, add 7 and 5. Write the sum as a numeral in base 10.",12
+radix-02,radix,0,1,8,"[7, 5]","In base 8, add 7 and 5. Write the sum as a numeral in base 8.",14
+radix-02,radix,1,0,10,"[7, 5]","Using radix 10, what numeral represents the sum of the digits 7 and 5?",12
+radix-02,radix,1,1,8,"[7, 5]","Using radix 8, what numeral represents the sum of the digits 7 and 5?",14
+radix-03,radix,0,0,8,"[6, 3]","In base 8, add 6 and 3. Write the sum as a numeral in base 8.",11
+radix-03,radix,0,1,10,"[6, 3]","In base 10, add 6 and 3. Write the sum as a numeral in base 10.",9
+radix-03,radix,1,0,8,"[6, 3]","Using radix 8, what numeral represents the sum of the digits 6 and 3?",11
+radix-03,radix,1,1,10,"[6, 3]","Using radix 10, what numeral represents the sum of the digits 6 and 3?",9
+radix-04,radix,0,0,10,"[3, 2]","In base 10, add 3 and 2. Write the sum as a numeral in base 10.",5
+radix-04,radix,0,1,7,"[3, 2]","In base 7, add 3 and 2. Write the sum as a numeral in base 7.",5
+radix-04,radix,1,0,10,"[3, 2]","Using radix 10, what numeral represents the sum of the digits 3 and 2?",5
+radix-04,radix,1,1,7,"[3, 2]","Using radix 7, what numeral represents the sum of the digits 3 and 2?",5
+operator-01,operator,0,0,add,"[17, 3]",Rule: add 3. Input: 17. What is the output?,20
+operator-01,operator,0,1,subtract,"[17, 3]",Rule: subtract 3. Input: 17. What is the output?,14
+operator-01,operator,1,0,add,"[17, 3]",A machine receives 17 and increases it by 3. What number comes out?,20
+operator-01,operator,1,1,subtract,"[17, 3]",A machine receives 17 and decreases it by 3. What number comes out?,14
+operator-02,operator,0,0,subtract,"[28, 6]",Rule: subtract 6. Input: 28. What is the output?,22
+operator-02,operator,0,1,add,"[28, 6]",Rule: add 6. Input: 28. What is the output?,34
+operator-02,operator,1,0,subtract,"[28, 6]",A machine receives 28 and decreases it by 6. What number comes out?,22
+operator-02,operator,1,1,add,"[28, 6]",A machine receives 28 and increases it by 6. What number comes out?,34
+operator-03,operator,0,0,add,"[12, 8]",Rule: add 8. Input: 12. What is the output?,20
+operator-03,operator,0,1,subtract,"[12, 8]",Rule: subtract 8. Input: 12. What is the output?,4
+operator-03,operator,1,0,add,"[12, 8]",A machine receives 12 and increases it by 8. What number comes out?,20
+operator-03,operator,1,1,subtract,"[12, 8]",A machine receives 12 and decreases it by 8. What number comes out?,4
+operator-04,operator,0,0,subtract,"[24, 5]",Rule: subtract 5. Input: 24. What is the output?,19
+operator-04,operator,0,1,add,"[24, 5]",Rule: add 5. Input: 24. What is the output?,29
+operator-04,operator,1,0,subtract,"[24, 5]",A machine receives 24 and decreases it by 5. What number comes out?,19
+operator-04,operator,1,1,add,"[24, 5]",A machine receives 24 and increases it by 5. What number comes out?,29
+letters-01,letters,0,0,vowels,"[""planet""]","Count the vowels (a, e, i, o, u) in the word ""planet"".",2
+letters-01,letters,0,1,consonants,"[""planet""]","Count the consonants (letters other than a, e, i, o, u) in the word ""planet"".",4
+letters-01,letters,1,0,vowels,"[""planet""]","How many of the letters in ""planet"" belong to the category vowels (a, e, i, o, u)?",2
+letters-01,letters,1,1,consonants,"[""planet""]","How many of the letters in ""planet"" belong to the category consonants (letters other than a, e, i, o, u)?",4
+letters-02,letters,0,0,consonants,"[""ocean""]","Count the consonants (letters other than a, e, i, o, u) in the word ""ocean"".",2
+letters-02,letters,0,1,vowels,"[""ocean""]","Count the vowels (a, e, i, o, u) in the word ""ocean"".",3
+letters-02,letters,1,0,consonants,"[""ocean""]","How many of the letters in ""ocean"" belong to the category consonants (letters other than a, e, i, o, u)?",2
+letters-02,letters,1,1,vowels,"[""ocean""]","How many of the letters in ""ocean"" belong to the category vowels (a, e, i, o, u)?",3
+letters-03,letters,0,0,vowels,"[""rhythm""]","Count the vowels (a, e, i, o, u) in the word ""rhythm"".",0
+letters-03,letters,0,1,consonants,"[""rhythm""]","Count the consonants (letters other than a, e, i, o, u) in the word ""rhythm"".",6
+letters-03,letters,1,0,vowels,"[""rhythm""]","How many of the letters in ""rhythm"" belong to the category vowels (a, e, i, o, u)?",0
+letters-03,letters,1,1,consonants,"[""rhythm""]","How many of the letters in ""rhythm"" belong to the category consonants (letters other than a, e, i, o, u)?",6
+letters-04,letters,0,0,consonants,"[""island""]","Count the consonants (letters other than a, e, i, o, u) in the word ""island"".",4
+letters-04,letters,0,1,vowels,"[""island""]","Count the vowels (a, e, i, o, u) in the word ""island"".",2
+letters-04,letters,1,0,consonants,"[""island""]","How many of the letters in ""island"" belong to the category consonants (letters other than a, e, i, o, u)?",4
+letters-04,letters,1,1,vowels,"[""island""]","How many of the letters in ""island"" belong to the category vowels (a, e, i, o, u)?",2
+sequence-01,sequence,0,0,add,"[2, 3, 4]",A sequence starts at 2. Each subsequent term is obtained by adding 3. What is term 4 (first term is term 1)?,11
+sequence-01,sequence,0,1,multiply,"[2, 3, 4]",A sequence starts at 2. Each subsequent term is obtained by multiplying by 3. What is term 4 (first term is term 1)?,54
+sequence-01,sequence,1,0,add,"[2, 3, 4]","The value at position 1 is 2. Repeat the instruction ""add 3"" to advance one position. Give the value at position 4.",11
+sequence-01,sequence,1,1,multiply,"[2, 3, 4]","The value at position 1 is 2. Repeat the instruction ""multiply 3"" to advance one position. Give the value at position 4.",54
+sequence-02,sequence,0,0,multiply,"[3, 2, 4]",A sequence starts at 3. Each subsequent term is obtained by multiplying by 2. What is term 4 (first term is term 1)?,24
+sequence-02,sequence,0,1,add,"[3, 2, 4]",A sequence starts at 3. Each subsequent term is obtained by adding 2. What is term 4 (first term is term 1)?,9
+sequence-02,sequence,1,0,multiply,"[3, 2, 4]","The value at position 1 is 3. Repeat the instruction ""multiply 2"" to advance one position. Give the value at position 4.",24
+sequence-02,sequence,1,1,add,"[3, 2, 4]","The value at position 1 is 3. Repeat the instruction ""add 2"" to advance one position. Give the value at position 4.",9
+sequence-03,sequence,0,0,add,"[5, 2, 3]",A sequence starts at 5. Each subsequent term is obtained by adding 2. What is term 3 (first term is term 1)?,9
+sequence-03,sequence,0,1,multiply,"[5, 2, 3]",A sequence starts at 5. Each subsequent term is obtained by multiplying by 2. What is term 3 (first term is term 1)?,20
+sequence-03,sequence,1,0,add,"[5, 2, 3]","The value at position 1 is 5. Repeat the instruction ""add 2"" to advance one position. Give the value at position 3.",9
+sequence-03,sequence,1,1,multiply,"[5, 2, 3]","The value at position 1 is 5. Repeat the instruction ""multiply 2"" to advance one position. Give the value at position 3.",20
+sequence-04,sequence,0,0,multiply,"[4, 3, 4]",A sequence starts at 4. Each subsequent term is obtained by multiplying by 3. What is term 4 (first term is term 1)?,108
+sequence-04,sequence,0,1,add,"[4, 3, 4]",A sequence starts at 4. Each subsequent term is obtained by adding 3. What is term 4 (first term is term 1)?,13
+sequence-04,sequence,1,0,multiply,"[4, 3, 4]","The value at position 1 is 4. Repeat the instruction ""multiply 3"" to advance one position. Give the value at position 4.",108
+sequence-04,sequence,1,1,add,"[4, 3, 4]","The value at position 1 is 4. Repeat the instruction ""add 3"" to advance one position. Give the value at position 4.",13
+policy-01,policy,0,0,14,[21],"Return policy: an item can be returned if it was bought at most 14 days ago. This item was bought 21 days ago. Is it eligible? Answer 1 for yes, 0 for no.",0
+policy-01,policy,0,1,30,[21],"Return policy: an item can be returned if it was bought at most 30 days ago. This item was bought 21 days ago. Is it eligible? Answer 1 for yes, 0 for no.",1
+policy-01,policy,1,0,14,[21],"A shop accepts returns through day 14, inclusive, after purchase. A customer bought an item 21 days ago. Can they return it? Use 1 for yes and 0 for no.",0
+policy-01,policy,1,1,30,[21],"A shop accepts returns through day 30, inclusive, after purchase. A customer bought an item 21 days ago. Can they return it? Use 1 for yes and 0 for no.",1
+policy-02,policy,0,0,30,[23],"Return policy: an item can be returned if it was bought at most 30 days ago. This item was bought 23 days ago. Is it eligible? Answer 1 for yes, 0 for no.",1
+policy-02,policy,0,1,14,[23],"Return policy: an item can be returned if it was bought at most 14 days ago. This item was bought 23 days ago. Is it eligible? Answer 1 for yes, 0 for no.",0
+policy-02,policy,1,0,30,[23],"A shop accepts returns through day 30, inclusive, after purchase. A customer bought an item 23 days ago. Can they return it? Use 1 for yes and 0 for no.",1
+policy-02,policy,1,1,14,[23],"A shop accepts returns through day 14, inclusive, after purchase. A customer bought an item 23 days ago. Can they return it? Use 1 for yes and 0 for no.",0
+policy-03,policy,0,0,14,[7],"Return policy: an item can be returned if it was bought at most 14 days ago. This item was bought 7 days ago. Is it eligible? Answer 1 for yes, 0 for no.",1
+policy-03,policy,0,1,30,[7],"Return policy: an item can be returned if it was bought at most 30 days ago. This item was bought 7 days ago. Is it eligible? Answer 1 for yes, 0 for no.",1
+policy-03,policy,1,0,14,[7],"A shop accepts returns through day 14, inclusive, after purchase. A customer bought an item 7 days ago. Can they return it? Use 1 for yes and 0 for no.",1
+policy-03,policy,1,1,30,[7],"A shop accepts returns through day 30, inclusive, after purchase. A customer bought an item 7 days ago. Can they return it? Use 1 for yes and 0 for no.",1
+policy-04,policy,0,0,30,[35],"Return policy: an item can be returned if it was bought at most 30 days ago. This item was bought 35 days ago. Is it eligible? Answer 1 for yes, 0 for no.",0
+policy-04,policy,0,1,14,[35],"Return policy: an item can be returned if it was bought at most 14 days ago. This item was bought 35 days ago. Is it eligible? Answer 1 for yes, 0 for no.",0
+policy-04,policy,1,0,30,[35],"A shop accepts returns through day 30, inclusive, after purchase. A customer bought an item 35 days ago. Can they return it? Use 1 for yes and 0 for no.",0
+policy-04,policy,1,1,14,[35],"A shop accepts returns through day 14, inclusive, after purchase. A customer bought an item 35 days ago. Can they return it? Use 1 for yes and 0 for no.",0

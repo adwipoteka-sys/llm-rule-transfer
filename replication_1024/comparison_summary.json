@@ -1,0 +1,275 @@
+{
+  "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+  "raw_sha256": {
+    "128": "80cc193af4113cf739fee19ba3fd9658bc44bee2f53c9cf0529a76054365ff26",
+    "1024": "2e77c0b0df6f651236eef9de642f2a58b89b7b1193f652c7e218c46868e40185"
+  },
+  "overall": {
+    "n": 360,
+    "old_strict": 64,
+    "new_strict": 64,
+    "old_correct": 162,
+    "new_correct": 195,
+    "old_length": 45,
+    "new_length": 4
+  },
+  "changed_text_count": 45,
+  "by_model": {
+    "qwen2.5:1.5b": {
+      "n": 60,
+      "old_strict": 8,
+      "new_strict": 8,
+      "old_correct": 19,
+      "new_correct": 30,
+      "old_length": 15,
+      "new_length": 0
+    },
+    "llama3.2:1b": {
+      "n": 60,
+      "old_strict": 4,
+      "new_strict": 4,
+      "old_correct": 25,
+      "new_correct": 25,
+      "old_length": 4,
+      "new_length": 3
+    },
+    "gemma3:1b": {
+      "n": 60,
+      "old_strict": 22,
+      "new_strict": 22,
+      "old_correct": 24,
+      "new_correct": 26,
+      "old_length": 2,
+      "new_length": 1
+    },
+    "smollm2:1.7b-instruct-q5_0": {
+      "n": 60,
+      "old_strict": 0,
+      "new_strict": 0,
+      "old_correct": 26,
+      "new_correct": 26,
+      "old_length": 0,
+      "new_length": 0
+    },
+    "granite3.3:2b": {
+      "n": 60,
+      "old_strict": 11,
+      "new_strict": 11,
+      "old_correct": 32,
+      "new_correct": 42,
+      "old_length": 11,
+      "new_length": 0
+    },
+    "phi3.5:3.8b-mini-instruct-q5_0": {
+      "n": 60,
+      "old_strict": 19,
+      "new_strict": 19,
+      "old_correct": 36,
+      "new_correct": 46,
+      "old_length": 13,
+      "new_length": 0
+    }
+  },
+  "by_variant": {
+    "base": {
+      "n": 120,
+      "old_strict": 20,
+      "new_strict": 20,
+      "old_correct": 48,
+      "new_correct": 64,
+      "old_length": 18,
+      "new_length": 1
+    },
+    "rephrased": {
+      "n": 120,
+      "old_strict": 20,
+      "new_strict": 20,
+      "old_correct": 58,
+      "new_correct": 60,
+      "old_length": 10,
+      "new_length": 3
+    },
+    "rule_changed": {
+      "n": 120,
+      "old_strict": 24,
+      "new_strict": 24,
+      "old_correct": 56,
+      "new_correct": 71,
+      "old_length": 17,
+      "new_length": 0
+    }
+  },
+  "by_family": {
+    "arithmetic_base": {
+      "n": 72,
+      "old_strict": 14,
+      "new_strict": 14,
+      "old_correct": 32,
+      "new_correct": 39,
+      "old_length": 15,
+      "new_length": 1
+    },
+    "arithmetic_rule": {
+      "n": 72,
+      "old_strict": 36,
+      "new_strict": 36,
+      "old_correct": 53,
+      "new_correct": 53,
+      "old_length": 0,
+      "new_length": 0
+    },
+    "letter_count": {
+      "n": 72,
+      "old_strict": 4,
+      "new_strict": 4,
+      "old_correct": 16,
+      "new_correct": 16,
+      "old_length": 0,
+      "new_length": 0
+    },
+    "logic_conditional": {
+      "n": 72,
+      "old_strict": 10,
+      "new_strict": 10,
+      "old_correct": 52,
+      "new_correct": 56,
+      "old_length": 4,
+      "new_length": 0
+    },
+    "sequence": {
+      "n": 72,
+      "old_strict": 0,
+      "new_strict": 0,
+      "old_correct": 9,
+      "new_correct": 31,
+      "old_length": 26,
+      "new_length": 3
+    }
+  },
+  "cap_effect": {
+    "strict": {
+      "n": 360,
+      "from_correct": 64,
+      "to_correct": 64,
+      "gain": 0,
+      "loss": 0,
+      "delta": 0.0,
+      "paired_mcnemar_p_naive": 1.0,
+      "cluster_count": 20,
+      "cluster_sign_flip_p": 1.0,
+      "cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "correct": {
+      "n": 360,
+      "from_correct": 162,
+      "to_correct": 195,
+      "gain": 33,
+      "loss": 0,
+      "delta": 0.09166666666666666,
+      "paired_mcnemar_p_naive": 2.3283064365386963e-10,
+      "cluster_count": 20,
+      "cluster_sign_flip_p": 0.001953125,
+      "cluster_bootstrap_95": [
+        0.03888888888888889,
+        0.15
+      ]
+    }
+  },
+  "unconditional": {
+    "old": {
+      "n": 120,
+      "from_correct": 58,
+      "to_correct": 56,
+      "gain": 22,
+      "loss": 24,
+      "delta": -0.016666666666666666,
+      "paired_mcnemar_p_naive": 0.8829959121223965,
+      "cluster_count": 20,
+      "cluster_sign_flip_p": 0.907989501953125,
+      "cluster_bootstrap_95": [
+        -0.15,
+        0.10833333333333334
+      ],
+      "rephrase_fail": 62,
+      "rule_fail": 64,
+      "both_correct": 34,
+      "only_rephrase_fail": 22,
+      "only_rule_fail": 24,
+      "both_fail": 40
+    },
+    "new": {
+      "n": 120,
+      "from_correct": 60,
+      "to_correct": 71,
+      "gain": 32,
+      "loss": 21,
+      "delta": 0.09166666666666666,
+      "paired_mcnemar_p_naive": 0.16897782228771874,
+      "cluster_count": 20,
+      "cluster_sign_flip_p": 0.3262939453125,
+      "cluster_bootstrap_95": [
+        -0.075,
+        0.25
+      ],
+      "rephrase_fail": 60,
+      "rule_fail": 49,
+      "both_correct": 39,
+      "only_rephrase_fail": 32,
+      "only_rule_fail": 21,
+      "both_fail": 28
+    }
+  },
+  "base_correct_conditional": {
+    "old": {
+      "n": 48,
+      "from_correct": 40,
+      "to_correct": 33,
+      "gain": 6,
+      "loss": 13,
+      "delta": -0.14583333333333334,
+      "paired_mcnemar_p_naive": 0.1670684814453125,
+      "cluster_count": 17,
+      "cluster_sign_flip_p": 0.42236328125,
+      "cluster_bootstrap_95": [
+        -0.37037037037037035,
+        0.11363636363636363
+      ],
+      "rephrase_fail": 8,
+      "rule_fail": 15,
+      "both_correct": 27,
+      "only_rephrase_fail": 6,
+      "only_rule_fail": 13,
+      "both_fail": 2
+    },
+    "new": {
+      "n": 64,
+      "from_correct": 43,
+      "to_correct": 51,
+      "gain": 19,
+      "loss": 11,
+      "delta": 0.125,
+      "paired_mcnemar_p_naive": 0.20048842206597328,
+      "cluster_count": 18,
+      "cluster_sign_flip_p": 0.441162109375,
+      "cluster_bootstrap_95": [
+        -0.13333333333333333,
+        0.39344262295081966
+      ],
+      "rephrase_fail": 21,
+      "rule_fail": 13,
+      "both_correct": 32,
+      "only_rephrase_fail": 19,
+      "only_rule_fail": 11,
+      "both_fail": 2
+    }
+  },
+  "new_limited_correct": 1,
+  "adjudication": "315 exact identical texts inherit original single-auditor labels; 45 changed responses audited separately using key and SHA256; not independently blinded.",
+  "sensitivity_excluding_new_faulty_rationale": {
+    "excluded_count": 3,
+    "correct": 192
+  }
+}

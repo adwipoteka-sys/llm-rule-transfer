@@ -1,0 +1,76 @@
+id,family,split,version,prompt,expected_answer
+arithmetic_base-00,arithmetic_base,dev,base,"In base 7, compute 6 + 5. Answer in base 7.",14
+arithmetic_base-00,arithmetic_base,dev,rephrased,Add the single-digit numerals 6 and 5 using radix 7; write the sum in that radix.,14
+arithmetic_base-00,arithmetic_base,dev,rule_changed,"In base 9, compute 6 + 5. Answer in base 9.",12
+arithmetic_base-01,arithmetic_base,test,base,"In base 8, compute 7 + 6. Answer in base 8.",15
+arithmetic_base-01,arithmetic_base,test,rephrased,Add the single-digit numerals 7 and 6 using radix 8; write the sum in that radix.,15
+arithmetic_base-01,arithmetic_base,test,rule_changed,"In base 10, compute 7 + 6. Answer in base 10.",13
+arithmetic_base-02,arithmetic_base,test,base,"In base 9, compute 8 + 7. Answer in base 9.",16
+arithmetic_base-02,arithmetic_base,test,rephrased,Add the single-digit numerals 8 and 7 using radix 9; write the sum in that radix.,16
+arithmetic_base-02,arithmetic_base,test,rule_changed,"In base 11, compute 8 + 7. Answer in base 11.",14
+arithmetic_base-03,arithmetic_base,test,base,"In base 10, compute 9 + 8. Answer in base 10.",17
+arithmetic_base-03,arithmetic_base,test,rephrased,Add the single-digit numerals 9 and 8 using radix 10; write the sum in that radix.,17
+arithmetic_base-03,arithmetic_base,test,rule_changed,"In base 12, compute 9 + 8. Answer in base 12.",15
+arithmetic_base-04,arithmetic_base,test,base,"In base 11, compute 10 + 9. Answer in base 11.",18
+arithmetic_base-04,arithmetic_base,test,rephrased,Add the single-digit numerals 10 and 9 using radix 11; write the sum in that radix.,18
+arithmetic_base-04,arithmetic_base,test,rule_changed,"In base 13, compute 10 + 9. Answer in base 13.",16
+arithmetic_rule-00,arithmetic_rule,dev,base,Rule: add 3. Input: 12. What is the output?,15
+arithmetic_rule-00,arithmetic_rule,dev,rephrased,A machine receives 12 and increases it by 3. What number comes out?,15
+arithmetic_rule-00,arithmetic_rule,dev,rule_changed,Rule: subtract 3. Input: 12. What is the output?,9
+arithmetic_rule-01,arithmetic_rule,test,base,Rule: add 4. Input: 19. What is the output?,23
+arithmetic_rule-01,arithmetic_rule,test,rephrased,A machine receives 19 and increases it by 4. What number comes out?,23
+arithmetic_rule-01,arithmetic_rule,test,rule_changed,Rule: subtract 4. Input: 19. What is the output?,15
+arithmetic_rule-02,arithmetic_rule,test,base,Rule: add 5. Input: 26. What is the output?,31
+arithmetic_rule-02,arithmetic_rule,test,rephrased,A machine receives 26 and increases it by 5. What number comes out?,31
+arithmetic_rule-02,arithmetic_rule,test,rule_changed,Rule: subtract 5. Input: 26. What is the output?,21
+arithmetic_rule-03,arithmetic_rule,test,base,Rule: add 6. Input: 33. What is the output?,39
+arithmetic_rule-03,arithmetic_rule,test,rephrased,A machine receives 33 and increases it by 6. What number comes out?,39
+arithmetic_rule-03,arithmetic_rule,test,rule_changed,Rule: subtract 6. Input: 33. What is the output?,27
+arithmetic_rule-04,arithmetic_rule,test,base,Rule: add 7. Input: 40. What is the output?,47
+arithmetic_rule-04,arithmetic_rule,test,rephrased,A machine receives 40 and increases it by 7. What number comes out?,47
+arithmetic_rule-04,arithmetic_rule,test,rule_changed,Rule: subtract 7. Input: 40. What is the output?,33
+letter_count-00,letter_count,dev,base,Count all letters in the word planet.,6
+letter_count-00,letter_count,dev,rephrased,How many alphabetic characters make up planet?,6
+letter_count-00,letter_count,dev,rule_changed,"Count vowels (a, e, i, o, u) in the word planet.",2
+letter_count-01,letter_count,test,base,Count all letters in the word circuit.,7
+letter_count-01,letter_count,test,rephrased,How many alphabetic characters make up circuit?,7
+letter_count-01,letter_count,test,rule_changed,"Count vowels (a, e, i, o, u) in the word circuit.",3
+letter_count-02,letter_count,test,base,Count all letters in the word library.,7
+letter_count-02,letter_count,test,rephrased,How many alphabetic characters make up library?,7
+letter_count-02,letter_count,test,rule_changed,"Count vowels (a, e, i, o, u) in the word library.",2
+letter_count-03,letter_count,test,base,Count all letters in the word equation.,8
+letter_count-03,letter_count,test,rephrased,How many alphabetic characters make up equation?,8
+letter_count-03,letter_count,test,rule_changed,"Count vowels (a, e, i, o, u) in the word equation.",5
+letter_count-04,letter_count,test,base,Count all letters in the word velocity.,8
+letter_count-04,letter_count,test,rephrased,How many alphabetic characters make up velocity?,8
+letter_count-04,letter_count,test,rule_changed,"Count vowels (a, e, i, o, u) in the word velocity.",3
+sequence-00,sequence,dev,base,An arithmetic sequence starts at 2 with common difference 3. What is term 4?,11
+sequence-00,sequence,dev,rephrased,"The first term is 2. Add 3 each step. Give the value at position 4, counting from 1.",11
+sequence-00,sequence,dev,rule_changed,A geometric sequence starts at 2 with common ratio 3. What is term 4?,54
+sequence-01,sequence,test,base,An arithmetic sequence starts at 3 with common difference 4. What is term 5?,19
+sequence-01,sequence,test,rephrased,"The first term is 3. Add 4 each step. Give the value at position 5, counting from 1.",19
+sequence-01,sequence,test,rule_changed,A geometric sequence starts at 3 with common ratio 4. What is term 5?,768
+sequence-02,sequence,test,base,An arithmetic sequence starts at 4 with common difference 5. What is term 6?,29
+sequence-02,sequence,test,rephrased,"The first term is 4. Add 5 each step. Give the value at position 6, counting from 1.",29
+sequence-02,sequence,test,rule_changed,A geometric sequence starts at 4 with common ratio 5. What is term 6?,12500
+sequence-03,sequence,test,base,An arithmetic sequence starts at 5 with common difference 6. What is term 7?,41
+sequence-03,sequence,test,rephrased,"The first term is 5. Add 6 each step. Give the value at position 7, counting from 1.",41
+sequence-03,sequence,test,rule_changed,A geometric sequence starts at 5 with common ratio 6. What is term 7?,233280
+sequence-04,sequence,test,base,An arithmetic sequence starts at 6 with common difference 7. What is term 8?,55
+sequence-04,sequence,test,rephrased,"The first term is 6. Add 7 each step. Give the value at position 8, counting from 1.",55
+sequence-04,sequence,test,rule_changed,A geometric sequence starts at 6 with common ratio 7. What is term 8?,4941258
+logic_conditional-00,logic_conditional,dev,base,"If P1, then Q1. We know P1. Is Q1 true?",Yes
+logic_conditional-00,logic_conditional,dev,rephrased,"Whenever P1 holds, Q1 holds. Assume P1 holds. Does Q1 hold?",Yes
+logic_conditional-00,logic_conditional,dev,rule_changed,"If P1, then not Q1. We know P1. Is Q1 true?",No
+logic_conditional-01,logic_conditional,test,base,"If P2, then not Q2. We know P2. Is Q2 true?",No
+logic_conditional-01,logic_conditional,test,rephrased,"Whenever P2 holds, not Q2 holds. Assume P2 holds. Does Q2 hold?",No
+logic_conditional-01,logic_conditional,test,rule_changed,"If P2, then Q2. We know P2. Is Q2 true?",Yes
+logic_conditional-02,logic_conditional,test,base,"If P3, then Q3. We know P3. Is Q3 true?",Yes
+logic_conditional-02,logic_conditional,test,rephrased,"Whenever P3 holds, Q3 holds. Assume P3 holds. Does Q3 hold?",Yes
+logic_conditional-02,logic_conditional,test,rule_changed,"If P3, then not Q3. We know P3. Is Q3 true?",No
+logic_conditional-03,logic_conditional,test,base,"If P4, then not Q4. We know P4. Is Q4 true?",No
+logic_conditional-03,logic_conditional,test,rephrased,"Whenever P4 holds, not Q4 holds. Assume P4 holds. Does Q4 hold?",No
+logic_conditional-03,logic_conditional,test,rule_changed,"If P4, then Q4. We know P4. Is Q4 true?",Yes
+logic_conditional-04,logic_conditional,test,base,"If P5, then Q5. We know P5. Is Q5 true?",Yes
+logic_conditional-04,logic_conditional,test,rephrased,"Whenever P5 holds, Q5 holds. Assume P5 holds. Does Q5 hold?",Yes
+logic_conditional-04,logic_conditional,test,rule_changed,"If P5, then not Q5. We know P5. Is Q5 true?",No

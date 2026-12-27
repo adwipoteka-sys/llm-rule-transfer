@@ -1,0 +1,35 @@
+{
+  "dataset_sha256": "e99aed3d4b436ef4daa202afeb1a2393d92eb6f743e2e7dd9f5c5288bfa5ea00",
+  "model_digests": {
+    "qwen2.5:1.5b": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "llama3.2:1b": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+    "gemma3:1b": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+    "smollm2:1.7b-instruct-q5_0": "b8b1fb6cc166b220620fae23cee48a4801aea4a0a1258b9f8182b005568f0fe5",
+    "granite3.3:2b": "07bd1f170855240f9e162bf54ea494a8bc1c73d8cbd1365d7fccbeb7d2504947",
+    "phi3.5:3.8b-mini-instruct-q5_0": "08d2a846d344b1d679b1591a447c3906ce9c71c51ec5c2fe072d33840df3b049"
+  },
+  "engine": {
+    "version": "0.40.25"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 1024
+  },
+  "prefix": "Solve the problem independently. Return a JSON object with one integer field named answer. No tools.\n\n",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answer": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "answer"
+    ],
+    "additionalProperties": false
+  },
+  "order_seed": 20261227,
+  "protocol": "new 20 groups, 2x2, independently queried, strict JSON integer scoring; no manual adjudication; no old scores pooled"
+}

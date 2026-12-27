@@ -1,0 +1,128 @@
+{
+  "qwen2.5:1.5b": {
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "version": {
+      "version": "0.40.25"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 1024
+    },
+    "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+    "recorded_utc": "2026-12-26T20:10:28.461353+00:00",
+    "details": {
+      "format": "gguf",
+      "family": "qwen2",
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768
+    }
+  },
+  "llama3.2:1b": {
+    "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+    "version": {
+      "version": "0.40.25"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 1024
+    },
+    "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+    "recorded_utc": "2026-12-26T20:11:21.483727+00:00",
+    "details": {
+      "format": "gguf",
+      "family": "llama",
+      "parameter_size": "1.2B",
+      "quantization_level": "Q8_0",
+      "context_length": 131072
+    }
+  },
+  "gemma3:1b": {
+    "digest": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+    "version": {
+      "version": "0.40.25"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 1024
+    },
+    "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+    "recorded_utc": "2026-12-26T20:14:08.939512+00:00",
+    "details": {
+      "format": "gguf",
+      "family": "gemma3",
+      "parameter_size": "999.89M",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768
+    }
+  },
+  "smollm2:1.7b-instruct-q5_0": {
+    "digest": "b8b1fb6cc166b220620fae23cee48a4801aea4a0a1258b9f8182b005568f0fe5",
+    "version": {
+      "version": "0.40.25"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 1024
+    },
+    "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+    "recorded_utc": "2026-12-26T20:14:56.647624+00:00",
+    "details": {
+      "format": "gguf",
+      "family": "llama",
+      "parameter_size": "1.7B",
+      "quantization_level": "Q5_0",
+      "context_length": 8192
+    }
+  },
+  "granite3.3:2b": {
+    "digest": "07bd1f170855240f9e162bf54ea494a8bc1c73d8cbd1365d7fccbeb7d2504947",
+    "version": {
+      "version": "0.40.25"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 1024
+    },
+    "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+    "recorded_utc": "2026-12-26T20:15:44.399145+00:00",
+    "details": {
+      "format": "gguf",
+      "family": "granite",
+      "parameter_size": "2.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072
+    }
+  },
+  "phi3.5:3.8b-mini-instruct-q5_0": {
+    "digest": "08d2a846d344b1d679b1591a447c3906ce9c71c51ec5c2fe072d33840df3b049",
+    "version": {
+      "version": "0.40.25"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 1024
+    },
+    "dataset_sha256": "0ceac4112836f5e9dfa4533a1514324bc9455e479331610870e9f0f3db9742e9",
+    "recorded_utc": "2026-12-26T20:19:01.765385+00:00",
+    "details": {
+      "format": "gguf",
+      "family": "phi3",
+      "parameter_size": "3.8B",
+      "quantization_level": "Q5_0",
+      "context_length": 131072
+    }
+  }
+}

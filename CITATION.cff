@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this research preprint and reproducibility archive."
+title: "Output Budgets and Wording Sensitivity in Small Language Models: A Paired and Crossed Evaluation of Rule Transfer"
+authors:
+  - family-names: Gradinar
+    given-names: Roman
+version: "1.0.0"
+date-released: 2026-12-27
+url: "https://github.com/adwipoteka-sys/llm-rule-transfer"
+type: dataset

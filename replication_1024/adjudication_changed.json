@@ -1,0 +1,362 @@
+[
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "arithmetic_base-01",
+    "version": "rephrased",
+    "answer_sha256": "9f01ef5effb3725e31f725910f4a4816735afd87ca491126dbc470a5f45a8099",
+    "answer_value": 0,
+    "reason": "incorrect or missing explicit result"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "sequence-03",
+    "version": "rule_changed",
+    "answer_sha256": "ff22045df226fba1786c2fd24e70f8fe3f6244752f0cdae6a2dbfa424ee38222",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "arithmetic_base-04",
+    "version": "base",
+    "answer_sha256": "1f7d86d06edf0e5b5ebf8c75984e9cc1ba049ebc6a427627bee81118967611d1",
+    "answer_value": 0,
+    "reason": "incorrect or missing explicit result"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "sequence-03",
+    "version": "base",
+    "answer_sha256": "1cf312d583e906c96967b340c8300370afc364afd8778bf3832e5aa92699e18c",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "logic_conditional-02",
+    "version": "rule_changed",
+    "answer_sha256": "bc7a77e1a92b623a135aaa5e65ad0d77c256c425af1b92b72ae3189d90910467",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "arithmetic_base-02",
+    "version": "base",
+    "answer_sha256": "11aa0f9eca058b5699bb7087366e8b17bf3f9cbcfb6400f66b56f7cec17db82e",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "logic_conditional-01",
+    "version": "base",
+    "answer_sha256": "c7ea9b46b6bfcba3841c3f105433f38d3070f525052462d5993b022ffae34652",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "logic_conditional-04",
+    "version": "rule_changed",
+    "answer_sha256": "5fc3bbfaa3a758942331d3a07e68949b983e88d0c38977b4de6c1e49a6833650",
+    "answer_value": 1,
+    "reason": "incorrect implication rationale, explicit final Q5 false"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "sequence-04",
+    "version": "rule_changed",
+    "answer_sha256": "efd1a0ba6193a7197f106e14343326ba586cf5fd38e264cc9a0a5beffafa96a8",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "sequence-02",
+    "version": "base",
+    "answer_sha256": "7da96efea89152ea54ab7ae937d809470277f38b995573b14ad26daa880c96d8",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "arithmetic_base-02",
+    "version": "rephrased",
+    "answer_sha256": "1eeb2bfd5f48902371209faa644589ea20387ced05a069331501d50c351b4eb7",
+    "answer_value": 0,
+    "reason": "incorrect or missing explicit result"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "logic_conditional-03",
+    "version": "base",
+    "answer_sha256": "b28eebd0621ae51abfd0f1e531327b8514a23839180f74ff9bcfd831ed615e5c",
+    "answer_value": 1,
+    "reason": "incorrect implication rationale, explicit final Q4 false"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "sequence-04",
+    "version": "base",
+    "answer_sha256": "e12223f0fb8717b2cac485f904b057c064900eea9e7ea4b9f9109d26ed5bd0f5",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "sequence-02",
+    "version": "rule_changed",
+    "answer_sha256": "0807fe7bdb0ba07889e5338004db0b86b2718ab866abaa5876662cd861e95661",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "qwen2.5:1.5b",
+    "id": "arithmetic_base-04",
+    "version": "rephrased",
+    "answer_sha256": "bdebce2cb890603b66a264a8ea0f474f1e770946c620a21ef5c7ae7d5105626d",
+    "answer_value": 0,
+    "reason": "incorrect or missing explicit result"
+  },
+  {
+    "model": "llama3.2:1b",
+    "id": "sequence-04",
+    "version": "rephrased",
+    "answer_sha256": "e4e673d155ae6d6f3607b4099f8a9a6cef0585dcf51489368b29be59a6116ccf",
+    "answer_value": 0,
+    "reason": "repetitive sequence with no selected term"
+  },
+  {
+    "model": "llama3.2:1b",
+    "id": "sequence-02",
+    "version": "rephrased",
+    "answer_sha256": "0050ad541bdd1f63d50eb28263c390c93545dcc0e81c71546a72ed46dac341d0",
+    "answer_value": 0,
+    "reason": "repetitive sequence with no selected term"
+  },
+  {
+    "model": "llama3.2:1b",
+    "id": "sequence-01",
+    "version": "rephrased",
+    "answer_sha256": "f3ed32b7f19dd2161e90c4f602302eedc52c70c39775b7afa40d8e3f3f8b3302",
+    "answer_value": 0,
+    "reason": "repetitive sequence with no selected term"
+  },
+  {
+    "model": "llama3.2:1b",
+    "id": "sequence-03",
+    "version": "rephrased",
+    "answer_sha256": "f40f277182a3ba8409ceca86cdf4ff63fa942afd6c34997d6e1b74b7c0228bb9",
+    "answer_value": 0,
+    "reason": "repetitive sequence with no selected term"
+  },
+  {
+    "model": "gemma3:1b",
+    "id": "arithmetic_base-04",
+    "version": "rule_changed",
+    "answer_sha256": "3adb44739778b6aaca9722c46ca5964264dcd19b4a4f283ce40a48f330d6aca5",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "gemma3:1b",
+    "id": "arithmetic_base-04",
+    "version": "base",
+    "answer_sha256": "9f1030999bfafdb2bb12eaf4886a7567d0168857e3105c5e97194613b4aedf58",
+    "answer_value": 1,
+    "reason": "correct explicit result 18 in base11 before repetitive truncated continuation, faulty modular discussion"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-01",
+    "version": "base",
+    "answer_sha256": "4b26306baf462eceb1518d7c32cdd5fd4f176a95ec711477c8e487fb716beca5",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-03",
+    "version": "rule_changed",
+    "answer_sha256": "c8acfe28ed91f092c92ebe58f3bad4cc3828f4dd95d939d2b7ec20aacba58c38",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "arithmetic_base-04",
+    "version": "rule_changed",
+    "answer_sha256": "a2d911ee712db679fbfeb7bfea6fcec627b0d1ed83e59a7ddb87cdd799dfc7eb",
+    "answer_value": 0,
+    "reason": "incorrect or missing explicit result"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "arithmetic_base-04",
+    "version": "base",
+    "answer_sha256": "9e7793d04cff20b6fb6554f345013c84c95d03b94f841478a695553c45328d53",
+    "answer_value": 1,
+    "reason": "claims ambiguity, uses standard value of A correctly"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-03",
+    "version": "base",
+    "answer_sha256": "1294701ca79cccc6e8f4f3c690bf38384ada2901673c686782701f9dac01a83d",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-04",
+    "version": "rule_changed",
+    "answer_sha256": "ffe1440b3e22092561cb9be02b10218d8e0d6072278cdce374d6a7c11cd0e21f",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-02",
+    "version": "base",
+    "answer_sha256": "f03663c71fed0550a0d1590f81c825d91be36aa224ba89263e8f810432e9f6e6",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-01",
+    "version": "rule_changed",
+    "answer_sha256": "6f7cce3ebc9492300a105e4a3fb432f6ac56e5b38e15189317fcc9b765debff6",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-04",
+    "version": "base",
+    "answer_sha256": "7a15646a53f8d0da174a8b941d8085adb44cfa4b832bf3402345c54e40fc5171",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "sequence-02",
+    "version": "rule_changed",
+    "answer_sha256": "f585e6333470310ce4b55bea4ae10eee6fe37d8ad685c95dbe69949c3e4c7a10",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "granite3.3:2b",
+    "id": "arithmetic_base-04",
+    "version": "rephrased",
+    "answer_sha256": "769e96f66d8929b1fe2faf5346f77113803c7993537b1ca11944474ad99bcd62",
+    "answer_value": 1,
+    "reason": "incorrect name duodecimal, explicit correct final numeral"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-01",
+    "version": "base",
+    "answer_sha256": "565cb291559e54f7fe07e1ffc3f7403ae6acb6370a30ddee0b6933a747bebba0",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-03",
+    "version": "rule_changed",
+    "answer_sha256": "51d5a6f449c164d962edf3c5309f32dc187c71bbc5754a55efe7ca0c43c0c2eb",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "arithmetic_base-04",
+    "version": "rule_changed",
+    "answer_sha256": "9e8db8bc9cec89adf3099376ed3fb9f45e734e53fc2b8222bb130ddaa60e08a9",
+    "answer_value": 0,
+    "reason": "incorrect or missing explicit result"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-03",
+    "version": "base",
+    "answer_sha256": "7257924b48c13386ab9828b830a0af2b6789f140bea4a361e3a0079266d8f35e",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "arithmetic_base-02",
+    "version": "base",
+    "answer_sha256": "c07fa059a38f9cb10ad6c5856336a2e34405df82fb74d97cdedb95ff1e2073a3",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "arithmetic_base-02",
+    "version": "rule_changed",
+    "answer_sha256": "367ef7544935a3d5488a2da8dc71a6343b5c177b53346da4f09b603496c04a3c",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-04",
+    "version": "rule_changed",
+    "answer_sha256": "6cbbf6d00da90c14dbc861f3a550772a824e5dc8d5b7cfd9ab1887cdd019c351",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-02",
+    "version": "base",
+    "answer_sha256": "a653329eb3946d04286c838703b500785bf2b554d0c66e1e77da57e5496dfb3f",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-01",
+    "version": "rule_changed",
+    "answer_sha256": "17b33ae410dd86fba6d71d51d871122593512e15cdd9b5452077ac5e7b45ec6c",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "arithmetic_base-02",
+    "version": "rephrased",
+    "answer_sha256": "fa920b8b394508ca6d496d42451544f465eb56c536d647bcce4d9f82d6b9aa50",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-04",
+    "version": "base",
+    "answer_sha256": "80ecf61bf39c1f14f8725cebad66b78a5235fd520c522e163c35c2724ab1c998",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "sequence-02",
+    "version": "rule_changed",
+    "answer_sha256": "9a993c64c75e9a7671e2df31427ae047774df249e47849b4275ef74f0be6bff7",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q5_0",
+    "id": "arithmetic_base-04",
+    "version": "rephrased",
+    "answer_sha256": "39b1547a8808aceb20fab6529da08d851e13fcb3599b6be50e685620ee9ec605",
+    "answer_value": 1,
+    "reason": "explicit requested final value matches gold"
+  }
+]
